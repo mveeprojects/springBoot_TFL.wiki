@@ -1,5 +1,6 @@
 **To do:**
 * Retrieve latest results on startup instead of post-constructor api call
+* Replace bar chart on line history searches to historical average of each type of line status per day
 * Manual searches should not be persisted
 * Move common navbar code to separate html file and reference where required
 * Bug - connecting to local mongo instance from docker container 
